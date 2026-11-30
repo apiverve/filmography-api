@@ -1,0 +1,171 @@
+openapi: 3.0.4
+info:
+  title: Filmography
+  description: >-
+    Filmography returns the films a person worked on, newest first, from their
+    name or Wikidata id: each film's title, year and the person's roles in it,
+    such as director and writer. Filter by role to get only the films someone
+    directed or acted in. When several people share a name, the best-known comes
+    first and the others are listed with a film they are known for. Covers the
+    cast and crew of about 450,000 films.
+  termsOfService: https://apiverve.com/terms/
+  contact:
+    name: APIVerve Support
+    email: hello@apiverve.com
+    url: https://apiverve.com/contact
+  version: 1.0.0
+externalDocs:
+  description: Learn more about APIVerve
+  url: https://docs.apiverve.com?utm_source=openapi
+servers:
+  - url: https://api.apiverve.com/
+paths:
+  /v1/filmography:
+    get:
+      summary: Filmography
+      description: >-
+        Get the films a person worked on by name or Wikidata id, newest first,
+        with their roles
+      operationId: filmography
+      parameters:
+        - name: name
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Person name, e.g. Christopher Nolan. Use name or id
+          example: Christopher Nolan
+        - name: id
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Wikidata id of the person, e.g. Q25191
+          example: Q25191
+        - name: role
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Only films with this role
+          example: director
+        - name: limit
+          in: query
+          schema:
+            type: integer
+          required: false
+          description: Maximum films to return (1-50)
+          example: 25
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    description: status
+                  error:
+                    type: string
+                    description: error
+                  data:
+                    type: object
+                    description: data
+              example:
+                status: ok
+                error: null
+                data:
+                  name: Christopher Nolan
+                  id: Q25191
+                  role: any
+                  count: 10
+                  filmsTotal: 21
+                  roles:
+                    director: 17
+                    writer: 15
+                    producer: 13
+                    actor: 3
+                    cinematographer: 3
+                    editor: 1
+                  films:
+                    - title: The Odyssey
+                      year: 2026
+                      roles:
+                        - director
+                        - writer
+                        - producer
+                      id: Q131547207
+                    - title: Oppenheimer
+                      year: 2023
+                      roles:
+                        - director
+                        - writer
+                        - producer
+                      id: Q108839994
+                    - title: Tenet
+                      year: 2020
+                      roles:
+                        - director
+                        - writer
+                        - producer
+                      id: Q63985561
+                    - title: Dunkirk
+                      year: 2017
+                      roles:
+                        - director
+                        - writer
+                        - producer
+                      id: Q21935651
+                    - title: Behind the Scenes
+                      year: 2017
+                      roles:
+                        - actor
+                      id: Q108257926
+                    - title: Quay
+                      year: 2015
+                      roles:
+                        - director
+                      id: Q21869743
+                    - title: Interstellar
+                      year: 2014
+                      roles:
+                        - director
+                        - writer
+                        - producer
+                      id: Q13417189
+                    - title: Transcendence
+                      year: 2014
+                      roles:
+                        - producer
+                      id: Q10384115
+                    - title: Man of Steel
+                      year: 2013
+                      roles:
+                        - writer
+                        - producer
+                      id: Q622769
+                    - title: The Dark Knight Rises
+                      year: 2012
+                      roles:
+                        - director
+                        - writer
+                        - producer
+                      id: Q189330
+                  otherMatches: []
+                  dataAsOf: '2026-11-22'
+        '401':
+          description: Your request was not authorized, or your API Key was invalid
+        '404':
+          description: Requested resource was not found
+        '500':
+          description: A server error has occurred, try again later
+components:
+  securitySchemes:
+    api_key:
+      type: apiKey
+      name: x-api-key
+      in: header
+security:
+  - api_key: []
