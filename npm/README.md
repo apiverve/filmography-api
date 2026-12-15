@@ -1,6 +1,6 @@
 # Filmography API
 
-Filmography returns the films a person worked on, newest first, from their name or Wikidata id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
+Filmography returns the films a person worked on, newest first, from their name or id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/filmography.svg)](https://www.npmjs.com/package/@apiverve/filmography)
 
@@ -58,7 +58,7 @@ Using the API is simple. All you have to do is make a request. The API will retu
 ```javascript
 var query = {
   name: "Christopher Nolan",
-  id: "Q25191",
+  id: "pr_d1lj5g28",
   role: "any",
   limit: 10
 };
@@ -81,7 +81,7 @@ You can also use promises to make requests. The API returns a promise that you c
 ```javascript
 var query = {
   name: "Christopher Nolan",
-  id: "Q25191",
+  id: "pr_d1lj5g28",
   role: "any",
   limit: 10
 };
@@ -105,7 +105,7 @@ You can also use async/await to make requests. The API returns a promise that yo
 async function makeRequest() {
     var query = {
   name: "Christopher Nolan",
-  id: "Q25191",
+  id: "pr_d1lj5g28",
   role: "any",
   limit: 10
 };
@@ -129,7 +129,7 @@ async function makeRequest() {
   "error": null,
   "data": {
     "name": "Christopher Nolan",
-    "id": "Q25191",
+    "id": "pr_d1lj5g28",
     "role": "any",
     "count": 10,
     "filmsTotal": 21,
@@ -150,7 +150,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q131547207"
+        "id": "fm_bwi6k0z4"
       },
       {
         "title": "Oppenheimer",
@@ -160,7 +160,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q108839994"
+        "id": "fm_5eor3a07"
       },
       {
         "title": "Tenet",
@@ -170,7 +170,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q63985561"
+        "id": "fm_9j1jnpwa"
       },
       {
         "title": "Dunkirk",
@@ -180,7 +180,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q21935651"
+        "id": "fm_8e6p2efw"
       },
       {
         "title": "Behind the Scenes",
@@ -188,7 +188,7 @@ async function makeRequest() {
         "roles": [
           "actor"
         ],
-        "id": "Q108257926"
+        "id": "fm_cyns3jr7"
       },
       {
         "title": "Quay",
@@ -196,7 +196,7 @@ async function makeRequest() {
         "roles": [
           "director"
         ],
-        "id": "Q21869743"
+        "id": "fm_1znjpjy0"
       },
       {
         "title": "Interstellar",
@@ -206,7 +206,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q13417189"
+        "id": "fm_37z3b7ee"
       },
       {
         "title": "Transcendence",
@@ -214,7 +214,7 @@ async function makeRequest() {
         "roles": [
           "producer"
         ],
-        "id": "Q10384115"
+        "id": "fm_3zws1xd8"
       },
       {
         "title": "Man of Steel",
@@ -223,7 +223,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q622769"
+        "id": "fm_1428v4lu"
       },
       {
         "title": "The Dark Knight Rises",
@@ -233,7 +233,7 @@ async function makeRequest() {
           "writer",
           "producer"
         ],
-        "id": "Q189330"
+        "id": "fm_1ejzxl9b"
       }
     ],
     "otherMatches": [],

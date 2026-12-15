@@ -16,7 +16,7 @@ const api = new filmographyAPI({
 // Example query
 var query = {
   name: "Christopher Nolan",
-  id: "Q25191",
+  id: "pr_d1lj5g28",
   role: "any",
   limit: 10
 };
