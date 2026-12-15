@@ -1,6 +1,6 @@
 # Filmography API - Dart/Flutter Client
 
-Filmography returns the films a person worked on, newest first, from their name or Wikidata id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
+Filmography returns the films a person worked on, newest first, from their name or id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_filmography.svg)](https://pub.dev/packages/apiverve_filmography)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_filmography: ^1.2.7
+  apiverve_filmography: ^1.2.8
 ```
 
 Then run:
@@ -35,7 +35,7 @@ void main() async {
   try {
     final response = await client.execute({
       'name': 'Christopher Nolan',
-      'id': 'Q25191',
+      'id': 'pr_d1lj5g28',
       'role': 'any',
       'limit': 10
     });
@@ -56,7 +56,7 @@ void main() async {
   "error": null,
   "data": {
     "name": "Christopher Nolan",
-    "id": "Q25191",
+    "id": "pr_d1lj5g28",
     "role": "any",
     "count": 10,
     "filmsTotal": 21,
@@ -77,7 +77,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q131547207"
+        "id": "fm_bwi6k0z4"
       },
       {
         "title": "Oppenheimer",
@@ -87,7 +87,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q108839994"
+        "id": "fm_5eor3a07"
       },
       {
         "title": "Tenet",
@@ -97,7 +97,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q63985561"
+        "id": "fm_9j1jnpwa"
       },
       {
         "title": "Dunkirk",
@@ -107,7 +107,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q21935651"
+        "id": "fm_8e6p2efw"
       },
       {
         "title": "Behind the Scenes",
@@ -115,7 +115,7 @@ void main() async {
         "roles": [
           "actor"
         ],
-        "id": "Q108257926"
+        "id": "fm_cyns3jr7"
       },
       {
         "title": "Quay",
@@ -123,7 +123,7 @@ void main() async {
         "roles": [
           "director"
         ],
-        "id": "Q21869743"
+        "id": "fm_1znjpjy0"
       },
       {
         "title": "Interstellar",
@@ -133,7 +133,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q13417189"
+        "id": "fm_37z3b7ee"
       },
       {
         "title": "Transcendence",
@@ -141,7 +141,7 @@ void main() async {
         "roles": [
           "producer"
         ],
-        "id": "Q10384115"
+        "id": "fm_3zws1xd8"
       },
       {
         "title": "Man of Steel",
@@ -150,7 +150,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q622769"
+        "id": "fm_1428v4lu"
       },
       {
         "title": "The Dark Knight Rises",
@@ -160,7 +160,7 @@ void main() async {
           "writer",
           "producer"
         ],
-        "id": "Q189330"
+        "id": "fm_1ejzxl9b"
       }
     ],
     "otherMatches": [],

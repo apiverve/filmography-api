@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [name] - Person name, e.g. Christopher Nolan. Use name or id [maxLength: 120]
-/// * [id] - Wikidata id of the person, e.g. Q25191 [maxLength: 12]
+/// * [id] - APIVerve person id from an earlier response (the id field) [maxLength: 12]
 /// * [role] - Only films with this role
 /// * [limit] - Maximum films to return (1-50) [min: 1, max: 50]
 class FilmographyClient {
