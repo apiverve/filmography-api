@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Filmography::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ name: "Christopher Nolan", id: "Q25191", role: "any", limit: 10 })
+    #   response = client.execute({ name: "Christopher Nolan", id: "pr_d1lj5g28", role: "any", limit: 10 })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/filmography?utm_source=ruby&utm_medium=referral&utm_content=readme

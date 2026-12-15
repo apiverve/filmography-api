@@ -4,6 +4,6 @@ require_relative "apiverve_filmography/client"
 
 module APIVerve
   module Filmography
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
