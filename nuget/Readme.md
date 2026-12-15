@@ -1,7 +1,7 @@
 Filmography API
 ============
 
-Filmography returns the films a person worked on, newest first, from their name or Wikidata id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
+Filmography returns the films a person worked on, newest first, from their name or id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.Filmography.svg)](https://www.nuget.org/packages/APIVerve.API.Filmography)
@@ -61,7 +61,7 @@ class Program
 
         var queryOptions = new FilmographyQueryOptions {
             Name = "Christopher Nolan",
-            Id = "Q25191",
+            Id = "pr_d1lj5g28",
             Role = "any",
             Limit = 10
         };
@@ -128,7 +128,7 @@ public class Example
 
         var queryOptions = new FilmographyQueryOptions {
             Name = "Christopher Nolan",
-            Id = "Q25191",
+            Id = "pr_d1lj5g28",
             Role = "any",
             Limit = 10
         };
@@ -163,7 +163,7 @@ public class Example
 
         var queryOptions = new FilmographyQueryOptions {
             Name = "Christopher Nolan",
-            Id = "Q25191",
+            Id = "pr_d1lj5g28",
             Role = "any",
             Limit = 10
         };
@@ -203,7 +203,7 @@ public class Example
 
         var queryOptions = new FilmographyQueryOptions {
             Name = "Christopher Nolan",
-            Id = "Q25191",
+            Id = "pr_d1lj5g28",
             Role = "any",
             Limit = 10
         };
@@ -262,7 +262,7 @@ public class Example
 
         var queryOptions = new FilmographyQueryOptions {
             Name = "Christopher Nolan",
-            Id = "Q25191",
+            Id = "pr_d1lj5g28",
             Role = "any",
             Limit = 10
         };
@@ -306,7 +306,7 @@ apiClient.AddCustomHeader("X-Request-ID", Guid.NewGuid().ToString());
 
 var queryOptions = new FilmographyQueryOptions {
     Name = "Christopher Nolan",
-    Id = "Q25191",
+    Id = "pr_d1lj5g28",
     Role = "any",
     Limit = 10
 };
@@ -335,7 +335,7 @@ apiClient.SetLogger(message =>
 
 var queryOptions = new FilmographyQueryOptions {
     Name = "Christopher Nolan",
-    Id = "Q25191",
+    Id = "pr_d1lj5g28",
     Role = "any",
     Limit = 10
 };
@@ -356,7 +356,7 @@ apiClient.SetRetryDelay(1500);        // Wait 1.5 seconds between retries (defau
 
 var queryOptions = new FilmographyQueryOptions {
     Name = "Christopher Nolan",
-    Id = "Q25191",
+    Id = "pr_d1lj5g28",
     Role = "any",
     Limit = 10
 };
@@ -371,7 +371,7 @@ The API client implements `IDisposable` for proper resource cleanup:
 ```csharp
 var queryOptions = new FilmographyQueryOptions {
     Name = "Christopher Nolan",
-    Id = "Q25191",
+    Id = "pr_d1lj5g28",
     Role = "any",
     Limit = 10
 };
@@ -394,7 +394,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
   "error": null,
   "data": {
     "name": "Christopher Nolan",
-    "id": "Q25191",
+    "id": "pr_d1lj5g28",
     "role": "any",
     "count": 10,
     "filmsTotal": 21,
@@ -415,7 +415,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q131547207"
+        "id": "fm_bwi6k0z4"
       },
       {
         "title": "Oppenheimer",
@@ -425,7 +425,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q108839994"
+        "id": "fm_5eor3a07"
       },
       {
         "title": "Tenet",
@@ -435,7 +435,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q63985561"
+        "id": "fm_9j1jnpwa"
       },
       {
         "title": "Dunkirk",
@@ -445,7 +445,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q21935651"
+        "id": "fm_8e6p2efw"
       },
       {
         "title": "Behind the Scenes",
@@ -453,7 +453,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
         "roles": [
           "actor"
         ],
-        "id": "Q108257926"
+        "id": "fm_cyns3jr7"
       },
       {
         "title": "Quay",
@@ -461,7 +461,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
         "roles": [
           "director"
         ],
-        "id": "Q21869743"
+        "id": "fm_1znjpjy0"
       },
       {
         "title": "Interstellar",
@@ -471,7 +471,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q13417189"
+        "id": "fm_37z3b7ee"
       },
       {
         "title": "Transcendence",
@@ -479,7 +479,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
         "roles": [
           "producer"
         ],
-        "id": "Q10384115"
+        "id": "fm_3zws1xd8"
       },
       {
         "title": "Man of Steel",
@@ -488,7 +488,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q622769"
+        "id": "fm_1428v4lu"
       },
       {
         "title": "The Dark Knight Rises",
@@ -498,7 +498,7 @@ using (var apiClient = new FilmographyAPIClient("[YOUR_API_KEY]"))
           "writer",
           "producer"
         ],
-        "id": "Q189330"
+        "id": "fm_1ejzxl9b"
       }
     ],
     "otherMatches": [],

@@ -17,7 +17,7 @@ namespace APIVerve.API.Filmography
         public string Name { get; set; }
 
         /// <summary>
-        /// Wikidata id of the person, e.g. Q25191
+        /// APIVerve person id from an earlier response (the id field)
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; }
