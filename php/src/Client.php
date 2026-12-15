@@ -15,7 +15,7 @@ use APIVerve\Filmography\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['name' => 'Christopher Nolan', 'id' => 'Q25191', 'role' => 'any', 'limit' => 10]);
+ * $response = $client->execute(['name' => 'Christopher Nolan', 'id' => 'pr_d1lj5g28', 'role' => 'any', 'limit' => 10]);
  * print_r($response);
  * ```
  *

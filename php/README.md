@@ -1,6 +1,6 @@
 # Filmography API - PHP Package
 
-Filmography returns the films a person worked on, newest first, from their name or Wikidata id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
+Filmography returns the films a person worked on, newest first, from their name or id: each film's title, year and the person's roles in it, such as director and writer. Filter by role to get only the films someone directed or acted in. When several people share a name, the best-known comes first and the others are listed with a film they are known for. Covers the cast and crew of about 450,000 films.
 
 ## Installation
 
@@ -29,7 +29,7 @@ $client = new Client('YOUR_API_KEY');
 // Make a request
 $response = $client->execute([
     'name' => 'Christopher Nolan',
-    'id' => 'Q25191',
+    'id' => 'pr_d1lj5g28',
     'role' => 'any',
     'limit' => 10
 ]);
@@ -47,7 +47,7 @@ use APIVerve\Filmography\Exceptions\APIException;
 use APIVerve\Filmography\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['name' => 'Christopher Nolan', 'id' => 'Q25191', 'role' => 'any', 'limit' => 10]);
+    $response = $client->execute(['name' => 'Christopher Nolan', 'id' => 'pr_d1lj5g28', 'role' => 'any', 'limit' => 10]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
@@ -75,7 +75,7 @@ $client = new Client(
   "error": null,
   "data": {
     "name": "Christopher Nolan",
-    "id": "Q25191",
+    "id": "pr_d1lj5g28",
     "role": "any",
     "count": 10,
     "filmsTotal": 21,
@@ -96,7 +96,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q131547207"
+        "id": "fm_bwi6k0z4"
       },
       {
         "title": "Oppenheimer",
@@ -106,7 +106,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q108839994"
+        "id": "fm_5eor3a07"
       },
       {
         "title": "Tenet",
@@ -116,7 +116,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q63985561"
+        "id": "fm_9j1jnpwa"
       },
       {
         "title": "Dunkirk",
@@ -126,7 +126,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q21935651"
+        "id": "fm_8e6p2efw"
       },
       {
         "title": "Behind the Scenes",
@@ -134,7 +134,7 @@ $client = new Client(
         "roles": [
           "actor"
         ],
-        "id": "Q108257926"
+        "id": "fm_cyns3jr7"
       },
       {
         "title": "Quay",
@@ -142,7 +142,7 @@ $client = new Client(
         "roles": [
           "director"
         ],
-        "id": "Q21869743"
+        "id": "fm_1znjpjy0"
       },
       {
         "title": "Interstellar",
@@ -152,7 +152,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q13417189"
+        "id": "fm_37z3b7ee"
       },
       {
         "title": "Transcendence",
@@ -160,7 +160,7 @@ $client = new Client(
         "roles": [
           "producer"
         ],
-        "id": "Q10384115"
+        "id": "fm_3zws1xd8"
       },
       {
         "title": "Man of Steel",
@@ -169,7 +169,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q622769"
+        "id": "fm_1428v4lu"
       },
       {
         "title": "The Dark Knight Rises",
@@ -179,7 +179,7 @@ $client = new Client(
           "writer",
           "producer"
         ],
-        "id": "Q189330"
+        "id": "fm_1ejzxl9b"
       }
     ],
     "otherMatches": [],
