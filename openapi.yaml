@@ -3,11 +3,11 @@ info:
   title: Filmography
   description: >-
     Filmography returns the films a person worked on, newest first, from their
-    name or Wikidata id: each film's title, year and the person's roles in it,
-    such as director and writer. Filter by role to get only the films someone
-    directed or acted in. When several people share a name, the best-known comes
-    first and the others are listed with a film they are known for. Covers the
-    cast and crew of about 450,000 films.
+    name or id: each film's title, year and the person's roles in it, such as
+    director and writer. Filter by role to get only the films someone directed
+    or acted in. When several people share a name, the best-known comes first
+    and the others are listed with a film they are known for. Covers the cast
+    and crew of about 450,000 films.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -24,8 +24,8 @@ paths:
     get:
       summary: Filmography
       description: >-
-        Get the films a person worked on by name or Wikidata id, newest first,
-        with their roles
+        Get the films a person worked on by name or id, newest first, with their
+        roles
       operationId: filmography
       parameters:
         - name: name
@@ -40,8 +40,8 @@ paths:
           schema:
             type: string
           required: false
-          description: Wikidata id of the person, e.g. Q25191
-          example: Q25191
+          description: APIVerve person id from an earlier response (the id field)
+          example: pr_d1lj5g28
         - name: role
           in: query
           schema:
@@ -78,7 +78,7 @@ paths:
                 error: null
                 data:
                   name: Christopher Nolan
-                  id: Q25191
+                  id: pr_d1lj5g28
                   role: any
                   count: 10
                   filmsTotal: 21
@@ -96,63 +96,63 @@ paths:
                         - director
                         - writer
                         - producer
-                      id: Q131547207
+                      id: fm_bwi6k0z4
                     - title: Oppenheimer
                       year: 2023
                       roles:
                         - director
                         - writer
                         - producer
-                      id: Q108839994
+                      id: fm_5eor3a07
                     - title: Tenet
                       year: 2020
                       roles:
                         - director
                         - writer
                         - producer
-                      id: Q63985561
+                      id: fm_9j1jnpwa
                     - title: Dunkirk
                       year: 2017
                       roles:
                         - director
                         - writer
                         - producer
-                      id: Q21935651
+                      id: fm_8e6p2efw
                     - title: Behind the Scenes
                       year: 2017
                       roles:
                         - actor
-                      id: Q108257926
+                      id: fm_cyns3jr7
                     - title: Quay
                       year: 2015
                       roles:
                         - director
-                      id: Q21869743
+                      id: fm_1znjpjy0
                     - title: Interstellar
                       year: 2014
                       roles:
                         - director
                         - writer
                         - producer
-                      id: Q13417189
+                      id: fm_37z3b7ee
                     - title: Transcendence
                       year: 2014
                       roles:
                         - producer
-                      id: Q10384115
+                      id: fm_3zws1xd8
                     - title: Man of Steel
                       year: 2013
                       roles:
                         - writer
                         - producer
-                      id: Q622769
+                      id: fm_1428v4lu
                     - title: The Dark Knight Rises
                       year: 2012
                       roles:
                         - director
                         - writer
                         - producer
-                      id: Q189330
+                      id: fm_1ejzxl9b
                   otherMatches: []
                   dataAsOf: '2026-11-22'
         '401':

@@ -18,7 +18,7 @@ def call_filmography_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;name&#x27;: &#x27;Christopher Nolan&#x27;, &#x27;id&#x27;: &#x27;Q25191&#x27;, &#x27;role&#x27;: &#x27;director&#x27;}
+        params &#x3D; {&#x27;name&#x27;: &#x27;Christopher Nolan&#x27;, &#x27;id&#x27;: &#x27;pr_d1lj5g28&#x27;, &#x27;role&#x27;: &#x27;director&#x27;}
 
         headers = {
             'x-api-key': API_KEY
